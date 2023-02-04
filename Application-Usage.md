@@ -3,7 +3,7 @@
 After following the [Install Guide](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Install-Guide) you will have have:
 
 - a built backend package
-- a complet setup of frontend for it to run
+- a complete setup of frontend for it to run
 
 and optionally
 
@@ -15,7 +15,7 @@ and optionally
 
 ### Start Frontend (If-and-only-if you didn't execute optional steps)
 
-This action is required if-and-only-if you didn't execute optional steps, because otherwise you would have already have a copy of frontend build inside bakcend package
+This action is required if-and-only-if you didn't execute optional steps, because otherwise you would have already have a copy of frontend build inside backend package
 
 | instruction | under windows | under linux |
 | --- | --- | --- |
