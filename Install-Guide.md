@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | nodejs | frontend | latest |
 | npm | frontend | latest |
-| jdk | backend | v17 |
+| java jdk | backend | v17 |
 | maven | backend | latest |
 
 ## Instructions
@@ -14,16 +14,16 @@
 ### Uploaded Binary
 
 A version of ready-to-use app is available at tags under `latest-master` tag, the file is `applicativo.jar`.
-Along with it there is 
+Along with it there's a snapshot of source code that has proven to be compiled successfully within our Github Action CI.
 
 ### From Source
 
 #### Downloading Source
 
 A version of ready-to-compile source is available at tags under `latest-master` tag.
-It's a snapshot of source code that has proven to be compiled successfuly within our Github Action CI.
+It's a snapshot of source code that has proven to be compiled successfully within our Github Action CI.
 
-Alternatively you may clone directly the content of repository from a commit in history that has a green mark (aka CI succeded).
+Alternatively you may clone directly the content of repository from a commit in history that has a green mark (aka CI succeeded).
 
 #### Building Frontend
 
