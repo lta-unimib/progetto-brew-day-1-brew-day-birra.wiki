@@ -20,7 +20,7 @@ This action is required if-and-only-if you didn't execute optional steps, becaus
 | instruction | under windows | under linux |
 | --- | --- | --- |
 | enter inside `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
-| run node | ```npm install``` | ```npm install``` |
+| run node | ```npm run serve``` | ```npm run serve``` |
 
 ### Start Backend
 
