@@ -19,14 +19,14 @@ Queste istruzioni vanno eseguite se e solo se non hai effettuato i passaggi opzi
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
-| spostati all'interno di `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
+| spostati all'interno di `frontend` | ```cd frontend``` | ```cd frontend``` |
 | esegui node | ```npm run serve``` | ```npm run serve``` |
 
 #### Avviare il Backend
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
-| spostati all'interno di `backend/brew-day-backend` | ```cd backend\brew-day-backend``` | ```cd backend/brew-day-backend``` |
+| spostati all'interno di `backend` | ```cd backend``` | ```cd backend``` |
 | esegui java | ```java -jar target\applicativo.jar``` | ```java -jar target/applicativo.jar``` |
 
 ### Ho scaricato la distribuzione binaria dalle releases
