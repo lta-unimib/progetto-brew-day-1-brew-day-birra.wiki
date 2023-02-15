@@ -41,7 +41,7 @@ Spostati all'interno della directory dove hai scaricato `applicativo.jar`.
 
 Apri il browser e visitita `localhost:8080`.
 
-## Pages
+## Pagine
 
 ### Home
 All'apertura dell'applicazione viene visualizzata la pagina 'Home'.
