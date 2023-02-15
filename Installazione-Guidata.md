@@ -1,6 +1,4 @@
-# Instalazione Guidata
-
-## Requisiti
+# Requisiti
 
 | dipendenza | componente | versione |
 | --- | --- | --- |
@@ -9,9 +7,9 @@
 | java jdk | backend | v17 |
 | maven | backend | ultima |
 
-## Istruzioni
+# Istruzioni
 
-### Codice Binario
+## Codice Binario
 
 Una versione ready-to-use è disponibile nei tags sotto il tag `latest-master` ed è il file `applicativo.jar`.
 Insieme ad essa è presente uno snapshot del codice sorgente che prova il successo della compilazione con le nostre Github Action CI.
@@ -23,18 +21,18 @@ Spostati all'interno della directory dove hai scaricato `brew-day.jar`.
 | esegui java | ```java -jar brew-day.jar``` | ```java -jar bew-day.jar``` |
 
 
-### Da Sorgente
+## Da Sorgente
 
-#### Scaricare il Sorgente
+### Scaricare il Sorgente
 
 Una versione ready-to-compile della sergente  è disponibile nei tags sotto il tag `latest-master`.
 Insieme ad essa è presente uno snapshot del codice sorgente che prova il successo della compilazione con le nostre Github Action CI.
 
 In alternativa puoi clonare direttamente il contenuto del repository da un commit nella history che ha una check verde (cioè CI con successo)
 
-#### Frontend e Backend separati
+### Frontend e Backend separati
 
-##### Frontend
+#### Frontend
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
@@ -42,7 +40,7 @@ In alternativa puoi clonare direttamente il contenuto del repository da un commi
 | installa le dipendenze npm | ```npm install``` | ```npm install``` |
 | esegui node | ```npm start``` | ```npm start``` |
 
-##### Backend
+#### Backend
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
@@ -52,9 +50,9 @@ In alternativa puoi clonare direttamente il contenuto del repository da un commi
 | esegui java | ```java -jar target\applicativo.jar``` | ```java -jar target/applicativo.jar``` |
 
 
-#### Applicativo integrato
+### Applicativo integrato
 
-##### Compilazione e avvio Applicazione
+#### Compilazione e avvio Applicazione
 
 Posizionati all'interno della root del progetto
 
