@@ -1,53 +1,53 @@
-# Install Guide
+# Instalazione Guidata
 
-## Requirements
+## Requisiti
 
-| dependency | component | version |
+| dipendenza | componente | versione |
 | --- | --- | --- |
-| nodejs | frontend | latest |
-| npm | frontend | latest |
+| nodejs | frontend | ultima |
+| npm | frontend | ultima |
 | java jdk | backend | v17 |
-| maven | backend | latest |
+| maven | backend | ultima |
 
-## Instructions
+## Istruzioni
 
-### Uploaded Binary
+### Codice Binario
 
-A version of ready-to-use app is available at tags under `latest-master` tag, the file is `applicativo.jar`.
-Along with it there's a snapshot of source code that has proven to be compiled successfully within our Github Action CI.
+Una versione ready-to-use è disponibile nei tags sotto il tag `latest-master` ed è il file `applicativo.jar`.
+Insieme ad essa è presente uno snapshot del codice sorgente che prova il successo della compilazione con le nostre Github Action CI.
 
-### From Source
+### Dal Sorgente
 
-#### Downloading Source
+#### Scaricare il Sorgente
 
-A version of ready-to-compile source is available at tags under `latest-master` tag.
-It's a snapshot of source code that has proven to be compiled successfully within our Github Action CI.
+Una versione ready-to-compile della sergente  è disponibile nei tags sotto il tag `latest-master`.
+Insieme ad essa è presente uno snapshot del codice sorgente che prova il successo della compilazione con le nostre Github Action CI.
 
-Alternatively you may clone directly the content of repository from a commit in history that has a green mark (aka CI succeeded).
+In alternativa puoi clonare direttamente il contenuto del repository da un commit nella history che ha una check verde (cioè CI con successo)
 
-#### Building Frontend
+#### Building del Frontend
 
-##### Mandatory
+##### Obbligatorio
 
-| instruction | under windows | under linux |
+| istruzione | per windows | per linux |
 | --- | --- | --- |
-| enter inside `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
-| install npm dependencies | ```npm install``` | ```npm install``` |
+| spostati all'interno di `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
+| installa le dipendenze npm | ```npm install``` | ```npm install``` |
 
-##### Optional
+##### Opzionale
 
-| instruction | under windows | under linux |
+| istruzione | per windows | per linux |
 | --- | --- | --- |
-| run tests and coverage | ```npm run coverage``` | ```npm run coverage``` |
-| build production distribution | ```npm run build``` | ```npm run build``` |
-| copy built distribution inside backend build path | ```copy build ..\..\backend\brew-day-backend\src\main\resources\static``` | ```cp build ../../backend/brew-day-backend/src/main/resources/static``` |
+| esegui i tests e la coverage | ```npm run coverage``` | ```npm run coverage``` |
+| costruzione della production distribution | ```npm run build``` | ```npm run build``` |
+| copia la distribuzione costruita all'interno del path della build del backend| ```copy build ..\..\backend\brew-day-backend\src\main\resources\static``` | ```cp build ../../backend/brew-day-backend/src/main/resources/static``` |
 
-#### Building Backend
+#### Building del Backend
 
-##### Mandatory
+##### Obbligatorio
 
-| instruction | under windows | under linux |
+| istruzione | per windows | per linux |
 | --- | --- | --- |
-| enter inside `backend/brew-day-backend` | ```cd backend\brew-day-backend``` | ```cd backend/brew-day-backend``` |
-| build package with maven | ```mvn verify package``` | ```mvn verify package``` |
-| rename built package | ```rename target\demo-*-SNAPSHOT.jar applicativo.jar``` | ```mv target/demo-0.0.1-SNAPSHOT.jar target/applicativo.jar``` |
+| spostati all'interno di  `backend/brew-day-backend` | ```cd backend\brew-day-backend``` | ```cd backend/brew-day-backend``` |
+| costruzione del package con maven | ```mvn verify package``` | ```mvn verify package``` |
+| rinomina il package costruito| ```rename target\demo-*-SNAPSHOT.jar applicativo.jar``` | ```mv target/demo-0.0.1-SNAPSHOT.jar target/applicativo.jar``` |
