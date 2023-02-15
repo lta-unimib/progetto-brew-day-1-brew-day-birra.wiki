@@ -1,6 +1,6 @@
 # Uso dell'Applicazione
 
-Dopo aver effettuato l'[Installazione Guidata](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Install-Guide) avrai a disposizione:
+Dopo aver effettuato l'[Installazione Guidata](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Installazione-Guidata) avrai a disposizione:
 
 - il package risultato della compilazione del backend
 - il setup completo del frontend per eseguirlo
