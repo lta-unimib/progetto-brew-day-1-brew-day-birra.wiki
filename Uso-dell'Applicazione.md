@@ -20,7 +20,7 @@ Queste istruzioni vanno eseguite se e solo se non hai effettuato i passaggi opzi
 | istruzione | per windows | per linux |
 | --- | --- | --- |
 | spostati all'interno di `frontend` | ```cd frontend``` | ```cd frontend``` |
-| esegui node | ```npm run serve``` | ```npm run serve``` |
+| esegui node | ```npm start``` | ```npm start``` |
 
 #### Avviare il Backend
 
