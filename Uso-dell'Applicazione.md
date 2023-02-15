@@ -1,42 +1,5 @@
 # Uso dell'Applicazione
 
-Dopo aver effettuato l'[Installazione Guidata](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Installazione-Guidata) avrai a disposizione:
-
-- il package risultato della compilazione del backend
-- il setup completo del frontend per eseguirlo
-
-e opzionalmente
-
-- una copia del frontend dentro al package del backend
-
-## Eseguire l'applicazione
-
-### Ho installato dal sorgente
-
-#### Avviare il Frontend (Solo se non hai eseguito i passaggi opzionali)
-
-Queste istruzioni vanno eseguite se e solo se non hai effettuato i passaggi opzionali, altrimenti avrai già una copia della built del frontend all'interno del package del backend
-
-| istruzione | per windows | per linux |
-| --- | --- | --- |
-| spostati all'interno di `frontend` | ```cd frontend``` | ```cd frontend``` |
-| esegui node | ```npm start``` | ```npm start``` |
-
-#### Avviare il Backend
-
-| istruzione | per windows | per linux |
-| --- | --- | --- |
-| spostati all'interno di `backend` | ```cd backend``` | ```cd backend``` |
-| esegui java | ```java -jar target\applicativo.jar``` | ```java -jar target/applicativo.jar``` |
-
-### Ho scaricato la distribuzione binaria dalle releases
-
-Spostati all'interno della directory dove hai scaricato `applicativo.jar`.
-
-| istruzione | per windows | per linux |
-| --- | --- | --- |
-| esegui java | ```java -jar applicativo.jar``` | ```java -jar applicativo.jar``` |
-
 ## Accedere all'applicazione
 
 Apri il browser e visitita `localhost:8080`.
