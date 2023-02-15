@@ -46,7 +46,7 @@ Apri il browser e visitita `localhost:8080`.
 ### Home
 All'apertura dell'applicazione viene visualizzata la pagina 'Home'.
 È inoltre possibile accedere a questa pagina premendo nella AppBar sul logo dell'applicazione.
-Nella pagina home è possibile visualizzare due sezioni: nella prima sezione viene visualizzato il consiglio su quale ricetta è possibile eseguire con gli ingredienti posseduti nell'inventario, mentre nella seconda sezione è possibile visualizzare la ricetta che è in programma di essere eseguita.
+Nella pagina 'Home' è possibile visualizzare due sezioni: nella prima sezione viene visualizzato il consiglio su quale ricetta è possibile eseguire con gli ingredienti posseduti nell'inventario, mentre nella seconda sezione è possibile visualizzare la ricetta che è in programma di essere eseguita.
 Nel caso non sia possibile eseguire una ricetta, viene visualizzata la lista degli ingredienti con le relative quantità mancanti.
 
 ### Ricette
