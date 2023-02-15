@@ -1,46 +1,79 @@
-# Application Usage
+# Uso dell'Applicazione
 
-After following the [Install Guide](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Install-Guide) you will have have:
+Dopo aver effettuato l'[Installazione Guidata](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Install-Guide) avrai a disposizione:
 
-- a built backend package
-- a complete setup of frontend for it to run
+- il package risultato della compilazione del backend
+- il setup completo del frontend per eseguirlo
 
-and optionally
+e opzionalmente
 
-- a copy of frontend inside backend package
+- una copia del frontend dentro al package del backend
 
-## Run Application
+## Eseguire l'applicazione
 
-### I installed from source
+### Ho installato dal sorgente
 
-### Start Frontend (If-and-only-if you didn't execute optional steps)
+#### Avviare il Frontend (Solo se non hai eseguito i passaggi opzionali)
 
-This action is required if-and-only-if you didn't execute optional steps, because otherwise you would have already have a copy of frontend build inside backend package
+Queste istruzioni vanno eseguite se e solo se non hai effettuato i passaggi opzionali, altrimenti avrai già una copia della built del frontend all'interno del package del backend
 
-| instruction | under windows | under linux |
+| istruzione | per windows | per linux |
 | --- | --- | --- |
-| enter inside `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
+| spostati all'interno di `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
 | run node | ```npm run serve``` | ```npm run serve``` |
 
-### Start Backend
+#### Avviare il Backend
 
-| instruction | under windows | under linux |
+| istruzione | per windows | per linux |
 | --- | --- | --- |
-| enter inside `backend/brew-day-backend` | ```cd backend\brew-day-backend``` | ```cd backend/brew-day-backend``` |
-| run java | ```java -jar target\applicativo.jar``` | ```java -jar target/applicativo.jar``` |
+| spostati all'interno di `backend/brew-day-backend` | ```cd backend\brew-day-backend``` | ```cd backend/brew-day-backend``` |
+| esegui java | ```java -jar target\applicativo.jar``` | ```java -jar target/applicativo.jar``` |
 
-### I downloaded binary distribution from releases
+### Ho scaricato la distribuzione binaria dalle releases
 
-Say you are inside the directory where you downloaded `applicativo.jar`.
+Spostati all'interno della directory dove hai scaricato `applicativo.jar`.
 
-| instruction | under windows | under linux |
+| istruzione | per windows | per linux |
 | --- | --- | --- |
-| run java | ```java -jar applicativo.jar``` | ```java -jar applicativo.jar``` |
+| esegui java | ```java -jar applicativo.jar``` | ```java -jar applicativo.jar``` |
 
-## Access the Runtime
+## Accedere all'applicazione
 
-Just open a browser and visit `localhost:8080`.
+Apri il browser e visitita `localhost:8080`.
 
 ## Pages
 
-TODO
+### Home
+All'apertura dell'applicazione viene visualizzata la pagina 'Home'.
+È inoltre possibile accedere a questa pagina premendo nella AppBar sul logo dell'applicazione.
+Nella pagina home è possibile visualizzare due sezioni: nella prima sezione viene visualizzato il consiglio su quale ricetta è possibile eseguire con gli ingredienti posseduti nell'inventario, mentre nella seconda sezione è possibile visualizzare la ricetta che è in programma di essere eseguita.
+Nel caso non sia possibile eseguire una ricetta, viene visualizzata la lista degli ingredienti con le relative quantità mancanti.
+
+### Ricette
+È possibile accedere a questa pagina premendo nella AppBar su 'Ricette'.
+Nella pagina 'Ricette' è possibile visualizzare tutte le ricette che sono state create, crearne una nuova e programmare la ricetta da eseguire con la relativa quantità.
+La ricerca di una ricetta può essere facilitata utilizzando il filtro per nome o ordinandole alfabeticamente per nome.
+Per ogni ricetta è possibile visualizzarne i dettagli, eseguirla, modificarla o eliminarla.
+Per eseguire una ricetta è necessario inserire un nome per la nuova birra. Nel caso non sia possibile eseguire una ricetta, viene visualizzata la lista degli ingredienti con le relative quantità mancanti.
+Nella modifica è possibile aggiornare il nome e la descrizione della ricetta, aggiungere degli ingredienti specificandone il nome e la quantità, modificare la quantità di ogni ingrediente esistente o eliminarlo.
+
+### Birre
+È possibile accedere a questa pagina premendo nella AppBar su 'Birre'.
+Nella pagina 'Birre' è possibile visualizzare tutte le birre che sono state prodotte.
+La ricerca di una birra può essere facilitata utilizzando il filtro per nome e per ricetta o ordinandole alfabeticamente per nome.
+Per ogni birra è possibile visualizzarne i dettagli, modificarla o eliminarla.
+Nella modica si può aggiornare il nome, aggiungere delle note specificandone il tipo ed il contenuto, modificare le note già esistenti o eliminarle.
+
+### Inventario
+È possibile accedere a questa pagina premendo nella AppBar su 'Inventario'.
+Nella pagina 'Inventario' si possono visualizzare tutti gli ingredienti acquistati con le relative quantità disponibili.
+Dopo aver eseguito una ricetta o effettuato la spesa, l'utente può verificare le quantità rimanenti di ogni ingrediente.
+
+### Spesa
+È possibile accedere a questa pagina premendo nella AppBar su 'Spesa'.
+Nella pagina 'Spesa' l'utente può creare una lista di ingredienti con le relative quantità che vuole acquistare.
+Una volta acquistati, gli ingredienti saranno disponibili nella pagina 'Inventario'.
+
+### Impostazioni
+È possibile accedere a questa pagina premendo nella AppBar su 'Impostazioni'.
+Nella pagina 'Impostazioni' è possibile inserire la capacità del proprio equipaggiamento ed il nome personale, impostare il colore del tema, selezionare uno sfondo, resettare la prossima ricetta da eseguire ed eliminare tutti i dati.
