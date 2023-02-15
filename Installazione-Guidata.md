@@ -31,7 +31,7 @@ In alternativa puoi clonare direttamente il contenuto del repository da un commi
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
-| spostati all'interno di `frontend/brew-day` | ```cd frontend\brew-day``` | ```cd frontend/brew-day``` |
+| spostati all'interno di `frontend` | ```cd frontend``` | ```cd frontend``` |
 | installa le dipendenze npm | ```npm install``` | ```npm install``` |
 
 ##### Opzionale
@@ -40,7 +40,7 @@ In alternativa puoi clonare direttamente il contenuto del repository da un commi
 | --- | --- | --- |
 | esegui i tests e la coverage | ```npm run coverage``` | ```npm run coverage``` |
 | costruzione della production distribution | ```npm run build``` | ```npm run build``` |
-| copia la distribuzione costruita all'interno del path della build del backend| ```copy build ..\..\backend\brew-day-backend\src\main\resources\static``` | ```cp build ../../backend/brew-day-backend/src/main/resources/static``` |
+| copia la distribuzione costruita all'interno del path della build del backend| ```copy build ..\..\backend\src\main\resources\static``` | ```cp build ../../backend/src/main/resources/static``` |
 
 #### Building del Backend
 
@@ -48,6 +48,6 @@ In alternativa puoi clonare direttamente il contenuto del repository da un commi
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
-| spostati all'interno di  `backend/brew-day-backend` | ```cd backend\brew-day-backend``` | ```cd backend/brew-day-backend``` |
+| spostati all'interno di  `backend` | ```cd backend``` | ```cd backend``` |
 | costruzione del package con maven | ```mvn verify package``` | ```mvn verify package``` |
 | rinomina il package costruito| ```rename target\demo-*-SNAPSHOT.jar applicativo.jar``` | ```mv target/demo-0.0.1-SNAPSHOT.jar target/applicativo.jar``` |
