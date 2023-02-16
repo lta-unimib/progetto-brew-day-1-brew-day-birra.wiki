@@ -20,6 +20,7 @@ Spostati all'interno della directory dove hai scaricato `brewday.jar`.
 | --- | --- | --- |
 | esegui java | ```java -jar brewday.jar``` | ```java -jar bewday.jar``` |
 
+Quindi visita `localhost:8080`.
 
 ## Da Sorgente
 
@@ -49,6 +50,7 @@ In alternativa puoi clonare direttamente il contenuto del repository nel branch 
 | rinomina il package costruito | ```rename target\backend-1.0.0.jar brewday.jar``` | ```mv target/backend-1.0.0.jar target/brewday.jar``` |
 | esegui java | ```java -jar target\brewday.jar``` | ```java -jar target/brewday.jar``` |
 
+Quindi visita `localhost:3000`.
 
 ### Applicativo integrato
 
@@ -61,3 +63,5 @@ Posizionati all'interno della root del progetto
 | compila il progetto | ```mvn clean package``` | ```mvn clean package``` |
 | rinomina il package costruito | ```rename backend\target\backend-1.0.0.jar brewday.jar``` | ```mv backend/target/backend-1.0.0.jar target/brewday.jar``` |
 | esegui java | ```java -jar backend/target/brewday.jar``` | ```jjava -jar backend/target/brewday.jar``` |
+
+Quindi visita `localhost:8080`.
