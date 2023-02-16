@@ -1,34 +1,34 @@
 # Requisiti
 
-| dipendenza | componente | versione |
-| --- | --- | --- |
-| nodejs | frontend | ultima |
-| npm | frontend | ultima |
-| java jdk | backend | v17 |
-| maven | backend | ultima |
+| dipendenza | componente | versione | condizione |
+| --- | --- | --- | --- |
+| nodejs | frontend | ultima | solo per frontend |
+| npm | frontend | ultima | solo per frontend |
+| java jdk | backend | v17 | in ogni caso |
+| maven | backend | ultima | in ogni caso |
 
 # Istruzioni
 
 ## Codice Binario
 
-Una versione ready-to-use è disponibile nei tags sotto il tag `latest-master` ed è il file `applicativo.jar`.
+Una versione ready-to-use è disponibile nei tags sotto il tag `latest-master` ed è il file `brewday.jar`.
 Insieme ad essa è presente uno snapshot del codice sorgente che prova il successo della compilazione con le nostre Github Action CI.
 
-Spostati all'interno della directory dove hai scaricato `brew-day.jar`.
+Spostati all'interno della directory dove hai scaricato `brewday.jar`.
 
 | istruzione | per windows | per linux |
 | --- | --- | --- |
-| esegui java | ```java -jar brew-day.jar``` | ```java -jar bew-day.jar``` |
+| esegui java | ```java -jar brewday.jar``` | ```java -jar bewday.jar``` |
 
 
 ## Da Sorgente
 
 ### Scaricare il Sorgente
 
-Una versione ready-to-compile della sergente  è disponibile nei tags sotto il tag `latest-master`.
-Insieme ad essa è presente uno snapshot del codice sorgente che prova il successo della compilazione con le nostre Github Action CI.
+Una versione ready-to-compile della sorgente è disponibile nei tags sotto il tag `latest-master`.
+Insieme ad essa è presente uno snapshot del compilato che prova il successo della compilazione con le nostre Github Action CI.
 
-In alternativa puoi clonare direttamente il contenuto del repository da un commit nella history che ha una check verde (cioè CI con successo)
+In alternativa puoi clonare direttamente il contenuto del repository nel branch master da un commit nella history che ha una check verde (cioè CI con successo)
 
 ### Frontend e Backend separati
 
@@ -46,8 +46,8 @@ In alternativa puoi clonare direttamente il contenuto del repository da un commi
 | --- | --- | --- |
 | spostati all'interno di  `backend` | ```cd backend``` | ```cd backend``` |
 | costruisci il package con maven | ```mvn verify package``` | ```mvn verify package``` |
-| rinomina il package costruito| ```rename target\backend-1.0.0.jar applicativo.jar``` | ```mv target/backend-1.0.0.jar target/applicativo.jar``` |
-| esegui java | ```java -jar target\applicativo.jar``` | ```java -jar target/applicativo.jar``` |
+| rinomina il package costruito | ```rename target\backend-1.0.0.jar brewday.jar``` | ```mv target/backend-1.0.0.jar target/brewday.jar``` |
+| esegui java | ```java -jar target\brewday.jar``` | ```java -jar target/brewday.jar``` |
 
 
 ### Applicativo integrato
@@ -59,4 +59,5 @@ Posizionati all'interno della root del progetto
 | istruzione | per windows | per linux |
 | --- | --- | --- |
 | compila il progetto | ```mvn clean package``` | ```mvn clean package``` |
-| esegui java | ```java -jar backend/target/backend-1.0.0.jar``` | ```jjava -jar backend/target/backend-1.0.0.jar``` |
+| rinomina il package costruito | ```rename backend\target\backend-1.0.0.jar brewday.jar``` | ```mv backend/target/backend-1.0.0.jar target/brewday.jar``` |
+| esegui java | ```java -jar backend/target/brewday.jar``` | ```jjava -jar backend/target/brewday.jar``` |
