@@ -1,6 +1,6 @@
 # Accedere all'applicazione
 
-Apri il browser e visitita `localhost:8080`.
+Apri il browser e visita `localhost:8080` o `localhost:3000`, in base a come hai installato l'applicazione (specificato in [Installazione Guidata](https://github.com/lta-unimib/progetto-brew-day-1-brew-day-birra/wiki/Installazione-Guidata))
 
 # Pagine
 
