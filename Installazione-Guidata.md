@@ -41,6 +41,9 @@ In alternativa puoi clonare direttamente il contenuto del repository nel branch 
 | installa le dipendenze npm | ```npm install``` | ```npm install``` |
 | esegui node | ```npm start``` | ```npm start``` |
 
+Per eseguire i test usare il comando `npm run coverage`.
+Avvertenze: i test sono molto pesanti a causa di JSDOM, sulla Github Action e sulle nostre macchine riescono tutti perche' sufficientemente potenti. Se si dispone di un computer troppo vecchio o poco potente e' possibile che si ottengano degli errori dettati dai timer di jest.
+
 #### Backend
 
 | istruzione | per windows | per linux |
